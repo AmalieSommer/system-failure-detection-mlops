@@ -1,5 +1,8 @@
 docs/site/
 
+# training data
+data/
+
 # test cache
 manual_test/
 
