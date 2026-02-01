@@ -1,5 +1,8 @@
 docs/site/
 
+# pretrained models
+models/
+
 # training data
 data/
 
